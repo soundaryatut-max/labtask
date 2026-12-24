@@ -1,2 +1,2 @@
 #labtask
-file:///C:/Users/acer/Downloads/labtask%20(1).html
+ https://soundaryatut-max.github.io/labtask/labtask.html
